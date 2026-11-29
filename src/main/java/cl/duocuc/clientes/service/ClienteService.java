@@ -25,7 +25,7 @@ public class ClienteService {
 
     public Cliente buscarPorId(Long id) {
         return repository.findById(id)
-                .orElseThrow(() -> new RecursoNoEncontradoException("No existe cliente con id " + id));
+                .orElseThrow(() -> new RecursoNoEncontradoException("No se encontro un cliente con id" + id));
     }
 
     @Transactional
